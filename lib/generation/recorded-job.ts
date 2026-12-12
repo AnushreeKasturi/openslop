@@ -12,7 +12,7 @@ const SERVER_RECORDED = { video: "video" } as const satisfies Record<
 	ResultKind
 >;
 
-export type ServerRecordedType = keyof typeof SERVER_RECORDED;
+type ServerRecordedType = keyof typeof SERVER_RECORDED;
 
 export const SERVER_RECORDED_TYPES = keysOf(SERVER_RECORDED);
 
